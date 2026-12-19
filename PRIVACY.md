@@ -13,7 +13,7 @@ Brawlytics records your game replays on your phone and sends them to the Brawlyt
 We do not sell your data and we do not show ads.
 
 ## Who stores it
-Accounts are stored by our provider, Supabase. Passwords are handled by Supabase and are never visible to us. Google or Discord sign-in shares only your email address with us.
+Accounts are stored by our provider, Supabase. Passwords are handled by Supabase and are never visible to us.
 
 ## Children
 You must be 13 or older to create an account. Anyone can use Brawlytics without an account.
